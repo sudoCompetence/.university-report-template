@@ -1,0 +1,125 @@
+%	BEGIN: Document Configuration
+%-------------------------------------------------------------------------------
+% \documentclass[a4paper,12pt,oneside,catalan]{report} %% ONESIDE
+\documentclass[a4paper,12pt,twoside,english]{report} %% TWOSIDE
+
+\doctitle{Subject}
+\docsubtitle{Document Title}
+\author{Tyson M. Koch \\ \texttt{5225552}}
+
+\footext{\includegraphics[width=10em]{static/umn-horizontal-digital.png}}
+\input{preamble}
+
+
+%	BEGIN: Document
+%-------------------------------------------------------------------------------
+\begin{document}
+\setlength{\baselineskip}{.70cm}
+
+
+%	BEGIN: Title Page
+%-------------------------------------------------------------------------------
+\begin{titlepage}
+    \maketitle\vfill
+    \centering\includegraphics[width=20em]{static/umn-horizontal-digital.png}
+    \doclicenseThis
+    \thispagestyle{empty}
+\end{titlepage}
+
+
+%	BEGIN: Table of Contents
+%-------------------------------------------------------------------------------
+\thispagestyle{plain}
+\tableofcontents
+\newpage\pagestyle{\defaultsettings}
+
+
+% Section: Abstract
+% ------------------------------------------------------------------------------
+\section{Abstract}
+\renewcommand{\abstractname}{\vspace{-\baselineskip}}
+\begin{abstract}
+    \lipsum[1]
+\end{abstract}
+
+
+% Section: Introduction
+% ------------------------------------------------------------------------------
+\section{Introduction}
+\begin{multicols}{2}
+    \lipsum[1]
+\end{multicols}
+
+
+% Subsection: Subsection
+% ------------------------------------------------------------------------------
+\subsection{Subsection}
+\begin{multicols}{2}
+    \lipsum[2]
+    \begin{equation}\label{eq:example-equation}
+        \frac{\partial f}{\partial x}(x,y)= dt
+    \end{equation}
+    \lipsum[2] \eqref{eq:example-equation}
+\end{multicols}
+
+
+% Section: End Matter
+% ------------------------------------------------------------------------------
+\section{End Matter}
+\begin{enumerate}
+    \item \lipsum[10]
+    \item \lipsum[11]
+\end{enumerate}
+
+\begin{definition}
+    \lipsum[16]
+\end{definition}
+
+\begin{theorem}
+    \lipsum[16]
+\end{theorem}
+
+\begin{corollary}
+    \lipsum[16]
+\end{corollary}
+
+\begin{remark}
+    \lipsum[16]
+\end{remark}
+
+\begin{exercise}
+    \lipsum[16]
+\end{exercise}
+
+\begin{proof}
+    \lipsum[16]
+\end{proof}
+
+\begin{proof}[Solution]
+    \lipsum[17]
+    This is an example citation (\cite{example-2026}, p. 1-5).
+\end{proof}
+
+\clearpage
+
+
+% Section: End Matter
+% ------------------------------------------------------------------------------
+\appendix
+\section{Appendix}
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=\textwidth]{static/image.png}
+    \caption{Caption of the photo.}
+    \label{fig:myimage}
+\end{figure}
+
+
+% Subsection: Bibliography
+% ------------------------------------------------------------------------------
+\clearpage
+\pagestyle{\auxsettings}
+\printbibliography[heading=bibintoc]
+\end{document}
+% ------------------------------------------------------------------------------
+% ------------------------------------------------------------------------------
